@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Yasmin & Aziz//Invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aziz-yasmin-engagement-20261219@invite
+DTSTAMP:20261127T014556Z
+DTSTART:20261219T053000Z
+DTEND:20261219T103000Z
+SUMMARY:Engagement of Yasmin & Aziz
+LOCATION:AR Convention\, Ponnur Road\, Guntur\, Andhra Pradesh
+DESCRIPTION:11:00 AM onwards\, AR Convention\, Ponnur Road\, Guntur.
+URL:https://www.google.com/maps/search/?api=1&query=AR+Convention+Ponnur+Road+Guntur
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Engagement of Yasmin & Aziz
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Engagement of Yasmin & Aziz
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
